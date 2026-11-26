@@ -1,0 +1,35 @@
+prefix: '&8[&6LintangRPG&8] &r'
+command:
+  player-only: '&cPerintah ini hanya dapat digunakan oleh pemain.'
+  no-permission: '&cKamu tidak memiliki izin.'
+  usage: '&ePenggunaan: {usage}'
+  unknown: '&cSubperintah tidak dikenal. Gunakan /lintangrpg help.'
+success:
+  reloaded: '&aKonfigurasi LintangRPG berhasil dimuat ulang.'
+  profile: '&eProfil {player}: Level {level} ({exp} EXP), Class {class}, Rank {rank}.'
+error:
+  player-not-found: '&cPemain tidak ditemukan.'
+  database: '&cTerjadi kesalahan saat mengakses data.'
+notification:
+  level-up: '&aLevel naik menjadi {level}!'
+  rank-up: '&6Rank naik menjadi {rank}!'
+  evolution: '&dClass berevolusi menjadi {class}!'
+  dungeon-started: '&eDungeon {dungeon} dimulai.'
+  dungeon-completed: '&aDungeon {dungeon} selesai.'
+  boss-spawned: '&cBoss {boss} muncul.'
+  boss-defeated: '&aBoss {boss} dikalahkan.'
+  reward: '&aKamu menerima {reward}.'
+party:
+  invite: '&e{player} mengundangmu ke party.'
+guild:
+  activity: '&bAktivitas guild: {message}'
+dungeon:
+  cooldown: '&cDungeon ini sedang cooldown selama {time}.'
+boss:
+  hunt-failed: '&cBoss hunt gagal; rank dikembalikan ke SSS.'
+economy:
+  unavailable: '&cProvider economy tidak tersedia.'
+trade:
+  cancelled: '&cTrade dibatalkan.'
+admin:
+  usage: '&ePenggunaan: /lintangrpg admin <reload|info>'

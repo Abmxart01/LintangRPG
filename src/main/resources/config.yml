@@ -1,0 +1,50 @@
+storage:
+  type: sqlite
+  sqlite-file: data/lintangrpg.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: lintangrpg
+    username: lintangrpg
+    password: change-me
+    parameters: useUnicode=true&characterEncoding=utf8
+
+character:
+  level-cap: 100
+  exp-formula: "100 * level^1.6"
+  stat-points-per-level: 5
+  death:
+    currency-loss-percent: 5.0
+    exp-loss-percent: 5.0
+
+combat:
+  mana-regeneration-percent-per-5-seconds: 5.0
+  stamina:
+    enabled: true
+    sprint-drain-per-second: 5.0
+    gathering-drain: 2.0
+    regeneration-percent-per-5-seconds: 10.0
+
+gathering:
+  activities: [mining, fishing, woodcutting, farming, foraging]
+
+party:
+  maximum-members: 5
+  dungeon-loot: sequential-round-robin
+
+guild:
+  maximum-members: 50
+  maximum-level: 100
+
+dungeon:
+  default-global-cooldown-seconds: 86400
+
+integrations:
+  excellent-economy: true
+  ecobits: true
+  vault: true
+  mythicmobs: true
+  modelengine: true
+  itemsadder: true
+  luckperms: true
+  geyser: true

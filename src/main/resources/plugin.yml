@@ -1,0 +1,19 @@
+name: LintangRPG
+version: '${version}'
+main: id.lintang.rpg.LintangRPGPlugin
+api-version: '1.21.11'
+authors: [Lintang Univers]
+description: Modular medieval fantasy MMORPG systems for Lintang Univers.
+load: POSTWORLD
+commands:
+  lintangrpg:
+    description: LintangRPG player and administration commands
+    usage: /lintangrpg <help|profile|reload|admin>
+    aliases: [lrpg]
+permissions:
+  lintangrpg.admin:
+    description: Access LintangRPG administration commands
+    default: op
+  lintangrpg.use:
+    description: Use LintangRPG player features
+    default: true
