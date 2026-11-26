@@ -1,0 +1,5 @@
+character:
+  level-cap: 100
+  exp-base: 100.0
+  exp-exponent: 1.6
+  stat-points-per-level: 5

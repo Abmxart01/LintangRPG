@@ -1,0 +1,65 @@
+classes:
+  knight:
+    name: '&fKnight'
+    description: '&7A stalwart defender trained to hold the line.'
+    combat-style: '&fFrontline / Defense'
+    innate: {str: 2, vit: 5, agi: 1, int: 0, per: 2}
+    skill-preview: ['Shield Bash', 'Vanguard Guard']
+    evolution-one: Paladin
+    evolution-two: Templar
+  warrior:
+    name: '&cWarrior'
+    description: '&7A versatile melee fighter with relentless pressure.'
+    combat-style: '&cMelee / Balanced'
+    innate: {str: 5, vit: 3, agi: 2, int: 0, per: 0}
+    skill-preview: ['Cleave', 'Battle Cry']
+    evolution-one: Gladiator
+    evolution-two: Warlord
+  assassin:
+    name: '&8Assassin'
+    description: '&7A swift combatant focused on precision and critical strikes.'
+    combat-style: '&8Agile / Critical'
+    innate: {str: 2, vit: 1, agi: 5, int: 0, per: 2}
+    skill-preview: ['Shadow Cut', 'Marked Target']
+    evolution-one: Shadowblade
+    evolution-two: Phantom
+  mage:
+    name: '&bMage'
+    description: '&7A wielder of arcane power and ranged magic.'
+    combat-style: '&bMagic / Ranged'
+    innate: {str: 0, vit: 1, agi: 2, int: 6, per: 1}
+    skill-preview: ['Arcane Bolt', 'Mana Surge']
+    evolution-one: Archmage
+    evolution-two: Grand Magus
+  archer:
+    name: '&aArcher'
+    description: '&7A ranged specialist who excels at accuracy.'
+    combat-style: '&aRanged / Precision'
+    innate: {str: 2, vit: 1, agi: 4, int: 0, per: 3}
+    skill-preview: ['Piercing Shot', 'Volley']
+    evolution-one: Marksman
+    evolution-two: Deadeye
+  healer:
+    name: '&dHealer'
+    description: '&7A support adept who restores allies and withstands danger.'
+    combat-style: '&dSupport / Healing'
+    innate: {str: 0, vit: 3, agi: 1, int: 5, per: 1}
+    skill-preview: ['Renew', 'Sanctuary']
+    evolution-one: Priest
+    evolution-two: High Priest
+  berserker:
+    name: '&cBerserker'
+    description: '&7A fierce warrior who trades caution for overwhelming force.'
+    combat-style: '&cMelee / Burst'
+    innate: {str: 6, vit: 3, agi: 1, int: 0, per: 0}
+    skill-preview: ['Rage Strike', 'Blood Rush']
+    evolution-one: Ravager
+    evolution-two: Dreadnought
+  summoner:
+    name: '&5Summoner'
+    description: '&7A controller who calls allies from beyond.'
+    combat-style: '&5Magic / Companions'
+    innate: {str: 0, vit: 2, agi: 1, int: 6, per: 1}
+    skill-preview: ['Call Wisp', 'Soul Link']
+    evolution-one: Conjurer
+    evolution-two: Arch Summoner
