@@ -1,20 +1,22 @@
 # LintangRPG
 
-Modular medieval-fantasy MMORPG plugin for the Lintang Univers Paper server.
+Modular medieval-fantasy MMORPG plugin for Lintang Univers, targeting Paper 1.21.11 and Java 25.
 
-## Build environment
-- Paper API: `1.21.11-R0.1-SNAPSHOT`
-- Java toolchain/release: 25
-- Gradle Wrapper: generate with a Gradle 9.1+ installation (`gradle wrapper --gradle-version 9.1.0`) on the maintainer's machine.
-- Default storage: SQLite; optional MySQL/MariaDB settings are in `config.yml`.
+## Current implemented slice
+- Gradle Java project, Paper API declaration, SQLite-backed player profiles.
+- Configurable eight class definitions and first-join class selection chest GUI.
+- Permanent one-time class selection, configurable EXP progression, manual stat allocation.
+- Persisted quest-completion records and sequential evolution gates; admin grant command.
+- Persisted rank counters and automatic configured promotion service.
 
-## Current implementation status
-This repository is being built incrementally. The current commit contains project bootstrap, plugin lifecycle, configurable messages, SQLite JDBC storage, an initial player profile repository, and basic `/lintangrpg` commands. It is **not a complete MMORPG implementation and is not claimed to compile or be production-ready**. Per the project request, no build or tests have been run.
+This remains an incremental implementation, not a finished MMORPG. No build or tests have been run as requested.
 
-## Initial commands
-- `/lintangrpg help`
-- `/lintangrpg profile [online-player]`
+## Commands
+- `/lintangrpg help`, `/lintangrpg profile`
+- `/lintangrpg class choose <class>`
+- `/lintangrpg stats add <str|vit|agi|int|per> <points>`
 - `/lintangrpg reload` (`lintangrpg.admin`)
+- `/lintangrpg admin evolution <online-player> <1|2>`
+- `/lintangrpg admin quest-complete <online-player> <quest-id>`
 
-## Data and safety notes
-SQLite data is written below the plugin data folder. Back up `plugins/LintangRPG/data` before upgrades. Optional integration adapters and gameplay modules remain to be implemented and verified against their installed plugin APIs.
+Use a compatible Gradle 9.1+ installation and Java 25. Owner performs all builds and tests. See `STATUS.md` for remaining systems.

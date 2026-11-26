@@ -1,23 +1,24 @@
-# Development status
-
-## Implemented in foundation commit
-- Gradle Java project settings (Java 25 toolchain and release target).
-- Paper 1.21.11 API dependency declaration.
-- Plugin descriptor and configurable root config/messages.
-- SQLite JDBC wiring and initial player profile schema/repository.
-- Initial `/lintangrpg` help/profile/reload/admin command routing.
+## Implemented
+- Gradle/Paper Java 25 bootstrap, descriptor, configurable root config/messages.
+- SQLite default connection and player profile / initial rank / quest schema.
+- First-join class preview/selection GUI and permanent class choice for all 8 configured base classes.
+- Configured character EXP formula, level cap and manual stat allocations.
+- Quest completion persistence, evolution-stage gate, sequential admin evolution command.
+- Rank progress repository and automatic promotion service based on configurable requirements.
 
 ## Not yet implemented
-- Character selection/preview/evolutions and verified quest completion.
-- Level/EXP progression, stats, rank and EX boss hunt.
-- Combat, weapon skills, passive traits, and stamina gameplay.
-- Equipment, crafting, gathering, familiars, spawn zones, MythicMobs/ModelEngine adapters.
-- Dungeon lifecycle, global cooldown and party loot distribution.
-- Economy provider adapters, auction, escrow trade.
-- Party, guild, collection, mail, notification and player/admin GUIs.
-- Database migrations beyond initial schema, offline cache, robust transactional escrow.
+- Class evolution ability and optional class weapon reward templates; quest subsystem integration beyond persisted completion API/admin validation.
+- EX boss-hunt window/demotion.
+- Character profile full GUI, stat formulas, innate bonuses applied to actual combat attributes, Essence of Rebirth.
+- Combat resource/weapon skill/passive systems.
+- Equipment, crafting, gathering gameplay and item integrations.
+- Familiar, zones and MythicMobs/ModelEngine adapters.
+- Dungeon lifecycle/reset/reward and party item distribution.
+- Economy adapters, auction, safe persistent escrow trade.
+- Party, guild, full collection/achievements, mail, notifications, all YAML menus and admin panel.
+- MySQL/MariaDB runtime driver dependency and robust schema migration framework.
 
-## Important constraints
-- Do not claim compilation or tests until the owner runs them.
-- Do not implement unsettled gameplay numbers as fixed constants; they must remain configurable.
-- Verify third-party plugin API versions before implementing integrations.
+## Constraints
+- No build or tests have been run; owner requested that.
+- Validate optional integrations against installed API versions before adapters are added.
+- Keep gameplay settings configurable and avoid implying unfinished modules are complete.

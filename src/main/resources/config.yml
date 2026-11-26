@@ -1,50 +1,31 @@
 storage:
   type: sqlite
   sqlite-file: data/lintangrpg.db
-  mysql:
-    host: localhost
-    port: 3306
-    database: lintangrpg
-    username: lintangrpg
-    password: change-me
-    parameters: useUnicode=true&characterEncoding=utf8
-
-character:
-  level-cap: 100
-  exp-formula: "100 * level^1.6"
-  stat-points-per-level: 5
-  death:
-    currency-loss-percent: 5.0
-    exp-loss-percent: 5.0
-
-combat:
-  mana-regeneration-percent-per-5-seconds: 5.0
-  stamina:
-    enabled: true
-    sprint-drain-per-second: 5.0
-    gathering-drain: 2.0
-    regeneration-percent-per-5-seconds: 10.0
-
-gathering:
-  activities: [mining, fishing, woodcutting, farming, foraging]
-
-party:
-  maximum-members: 5
-  dungeon-loot: sequential-round-robin
-
-guild:
-  maximum-members: 50
-  maximum-level: 100
-
-dungeon:
-  default-global-cooldown-seconds: 86400
-
-integrations:
-  excellent-economy: true
-  ecobits: true
-  vault: true
-  mythicmobs: true
-  modelengine: true
-  itemsadder: true
-  luckperms: true
-  geyser: true
+  mysql: {host: localhost, port: 3306, database: lintangrpg, username: lintangrpg, password: change-me, parameters: useUnicode=true&characterEncoding=utf8}
+character: {level-cap: 100, exp-base: 100.0, exp-exponent: 1.6, stat-points-per-level: 5, death: {currency-loss-percent: 5.0, exp-loss-percent: 5.0}}
+evolution:
+  quests:
+    knight: {1: knight_evolution_1, 2: knight_evolution_2}
+    warrior: {1: warrior_evolution_1, 2: warrior_evolution_2}
+    assassin: {1: assassin_evolution_1, 2: assassin_evolution_2}
+    mage: {1: mage_evolution_1, 2: mage_evolution_2}
+    archer: {1: archer_evolution_1, 2: archer_evolution_2}
+    healer: {1: healer_evolution_1, 2: healer_evolution_2}
+    berserker: {1: berserker_evolution_1, 2: berserker_evolution_2}
+    summoner: {1: summoner_evolution_1, 2: summoner_evolution_2}
+rank:
+  requirements:
+    D: {level: 10, ore_mining: 25, gathering: 10, monster_kills: 50, boss_kills: 0, dungeon_completions: 0}
+    C: {level: 20, ore_mining: 100, gathering: 50, monster_kills: 200, boss_kills: 2, dungeon_completions: 1}
+    B: {level: 30, ore_mining: 250, gathering: 150, monster_kills: 500, boss_kills: 5, dungeon_completions: 3}
+    A: {level: 40, ore_mining: 500, gathering: 300, monster_kills: 1000, boss_kills: 10, dungeon_completions: 8}
+    S: {level: 50, ore_mining: 1000, gathering: 600, monster_kills: 2500, boss_kills: 20, dungeon_completions: 15}
+    SS: {level: 60, ore_mining: 2000, gathering: 1000, monster_kills: 5000, boss_kills: 40, dungeon_completions: 30}
+    SSS: {level: 75, ore_mining: 5000, gathering: 2500, monster_kills: 10000, boss_kills: 100, dungeon_completions: 75}
+    EX: {level: 100, ore_mining: 10000, gathering: 5000, monster_kills: 25000, boss_kills: 1, dungeon_completions: 100}
+combat: {mana-regeneration-percent-per-5-seconds: 5.0, stamina: {enabled: true, sprint-drain-per-second: 5.0, gathering-drain: 2.0, regeneration-percent-per-5-seconds: 10.0}}
+gathering: {activities: [mining, fishing, woodcutting, farming, foraging]}
+party: {maximum-members: 5, dungeon-loot: sequential-round-robin}
+guild: {maximum-members: 50, maximum-level: 100}
+dungeon: {default-global-cooldown-seconds: 86400}
+integrations: {excellent-economy: true, ecobits: true, vault: true, mythicmobs: true, modelengine: true, itemsadder: true, luckperms: true, geyser: true}
