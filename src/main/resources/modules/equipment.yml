@@ -1,0 +1,19 @@
+items:
+  novice_sword:
+    name: '&fNovice Sword'
+    material: IRON_SWORD
+    level: 1
+    grade: Common
+    slot: MAIN_HAND
+    classes: [knight, warrior, assassin, berserker]
+    stats: {physical_damage: 4.0}
+    lore: ['&7A reliable weapon for a new adventurer.']
+  novice_staff:
+    name: '&bNovice Staff'
+    material: BLAZE_ROD
+    level: 1
+    grade: Common
+    slot: MAIN_HAND
+    classes: [mage, healer, summoner]
+    stats: {magic_damage: 4.0, mana: 10.0}
+    lore: ['&7A simple focus for arcane arts.']
